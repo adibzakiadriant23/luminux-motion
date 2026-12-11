@@ -51,3 +51,23 @@ Website profil bisnis untuk jasa fotografi, videografi/dokumentasi, dan produksi
 - Aktifkan HTTPS dan siapkan konfigurasi email/backup database untuk produksi.
 
 Catatan: paket ini berisi file aplikasi untuk ditempelkan ke proyek Laravel, bukan instalasi Laravel lengkap dan bukan folder `vendor`.
+
+
+# Luminux Motion
+
+Website Jasa Dokumentasi dan Produksi Film Pendek.
+
+## Identitas Kelompok
+
+**Nama Kelompok: Luminux Team**
+
+### Anggota Kelompok
+
+1. Adib Zaky Adriant
+2. Muhammad Zidan
+3. Ilham Fariza
+
+## Deskripsi Proyek
+
+Luminux Motion merupakan website jasa dokumentasi yang menyediakan layanan fotografi, videografi, dokumentasi acara, dan produksi film pendek.
+
